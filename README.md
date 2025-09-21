@@ -89,11 +89,11 @@ Para visualizar o site, basta seguir os passos abaixo:
 
 1.  Clone este repositório para sua máquina local:
     ```bash
-    git clone [https://github.com/pedrohmbernardes/website-empresarial-barbearia-ImperiumBarber](https://github.com/pedrohmbernardes/website-empresarial-barbearia-ImperiumBarber)
+    git clone [https://github.com/pedrohmbernardes/website-empresa-barbercria-trabalhoa4-frontend](https://github.com/pedrohmbernardes/website-empresa-barbercria-trabalhoa4-frontend)
     ```
 2.  Navegue até o diretório do projeto:
     ```bash
-    cd website-empresarial-barbearia-ImperiumBarber
+    cd website-empresa-barbercria-trabalhoa4-frontend
     ```
 3.  Abra o arquivo `index.html` em seu navegador de preferência.
 
